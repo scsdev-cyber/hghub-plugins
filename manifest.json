@@ -1,6 +1,6 @@
 {
   "name": "HGhub 插件合集",
-  "description": "合并自 25 个 manifest 的 124 个插件（已移除 28 个失效站点，2026-12-19 检测）；url 均为绝对地址。",
+  "description": "合并自 25 个 manifest 的 123 个插件（已移除 28 个失效站点，2026-12-19 检测）；url 均为绝对地址。",
   "plugins": [
     {
       "id": "101movies",
@@ -713,12 +713,6 @@
       "name": "HKDoll",
       "version": "0.6.22",
       "url": "https://raw.githubusercontent.com/davncl-star/hghub-hongguo-plugins/main/dist/hkdoll.js"
-    },
-    {
-      "id": "zhenguojian.hongguo",
-      "name": "紅果",
-      "version": "0.6.22",
-      "url": "https://raw.githubusercontent.com/davncl-star/hghub-hongguo-plugins/main/dist/hongguo.js"
     },
     {
       "id": "zhenguojian.huaguo",
